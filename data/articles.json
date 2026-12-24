@@ -1,0 +1,112 @@
+[
+  {
+    "id": "portable-monitors-laptops-2026",
+    "title": "Best Portable USB-C Monitors for Dual-Screen Laptops & Travel",
+    "category": "Smart & Mobile Tech",
+    "summary": "Five-figure desk setups are unnecessary when a slim USB-C display can add a second screen to hotel rooms, coworking desks, and kitchen tables.",
+    "url": "posts/best-portable-monitors-laptops-2026.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "monitor",
+    "featured": true
+  },
+  {
+    "id": "noise-cancelling-earbuds-work-calls",
+    "title": "Best Noise-Cancelling Wireless Earbuds for Clear Work Calls",
+    "category": "Smart & Mobile Tech",
+    "summary": "Great work earbuds must silence the room for you and keep your voice clear for everyone else, without aching ears by mid-afternoon.",
+    "url": "posts/best-noise-cancelling-earbuds-work-calls.html",
+    "date": "2026-12-24",
+    "readTime": "6 min read",
+    "icon": "earbuds",
+    "featured": false
+  },
+  {
+    "id": "gps-dog-trackers-no-subscription",
+    "title": "Best GPS Dog Collar Trackers for Hiking & Escape Artists",
+    "category": "Outdoor & Active Pet Gear",
+    "summary": "Honest picks for finding an escaped dog without monthly fees, plus clear guidance on when Bluetooth trackers are not enough for remote trails.",
+    "url": "posts/best-gps-dog-trackers-no-subscription.html",
+    "date": "2026-12-24",
+    "readTime": "6 min read",
+    "icon": "gps",
+    "featured": true
+  },
+  {
+    "id": "smart-plugs-energy-monitoring",
+    "title": "Best Wi-Fi Smart Plugs with Energy Monitoring for Home Automation",
+    "category": "Smart & Mobile Tech",
+    "summary": "Energy-monitoring smart plugs reveal which appliances quietly waste power, then automate them on schedules that fit real routines at home.",
+    "url": "posts/best-smart-plugs-energy-monitoring.html",
+    "date": "2026-12-23",
+    "readTime": "6 min read",
+    "icon": "plug",
+    "featured": false
+  },
+  {
+    "id": "insulated-dog-water-bottles-travel",
+    "title": "Best Leak-Proof Travel Dog Water Bottles for Walks & Road Trips",
+    "category": "Outdoor & Active Pet Gear",
+    "summary": "Leak-resistant dog water bottles with built-in bowls for walks, hikes, and road trips, compared on sealing, one-hand use, cleaning, and packability.",
+    "url": "posts/best-insulated-dog-water-bottles-travel.html",
+    "date": "2026-12-23",
+    "readTime": "6 min read",
+    "icon": "bottle",
+    "featured": false
+  },
+  {
+    "id": "webcam-4k-streaming-meetings",
+    "title": "Best 4K Webcams with Auto-Framing & Low-Light Correction",
+    "category": "Smart & Mobile Tech",
+    "summary": "A good 4K webcam flatters you in dim rooms, keeps you framed when you move, and makes client calls look professionally produced.",
+    "url": "posts/best-webcam-4k-streaming-meetings.html",
+    "date": "2026-12-22",
+    "readTime": "6 min read",
+    "icon": "webcam",
+    "featured": false
+  },
+  {
+    "id": "no-pull-dog-harnesses-reflective",
+    "title": "Best Reflective No-Pull Dog Harnesses for Large & Medium Dogs",
+    "category": "Outdoor & Active Pet Gear",
+    "summary": "Reflective no-pull harnesses for medium and large dogs, compared on front-clip control, fit adjustment, padding, handles, and visibility for evening walks.",
+    "url": "posts/best-no-pull-dog-harnesses-reflective.html",
+    "date": "2026-12-22",
+    "readTime": "6 min read",
+    "icon": "harness",
+    "featured": true
+  },
+  {
+    "id": "laptop-cooling-pads-quiet",
+    "title": "Best Quiet Laptop Cooling Pads for Heavy Workloads & Gaming",
+    "category": "Smart & Mobile Tech",
+    "summary": "A quiet cooling pad can tame hot, throttling laptops during long renders and game sessions without sounding like a small aircraft.",
+    "url": "posts/best-laptop-cooling-pads-quiet.html",
+    "date": "2026-12-21",
+    "readTime": "6 min read",
+    "icon": "coolingpad",
+    "featured": false
+  },
+  {
+    "id": "airline-approved-pet-carriers",
+    "title": "Best Airline-Approved Soft-Sided Pet Carriers for Cats & Small Dogs",
+    "category": "Outdoor & Active Pet Gear",
+    "summary": "Soft-sided in-cabin pet carriers for cats and small dogs, compared on flexibility, ventilation, entry points, structure, and airline rule readiness.",
+    "url": "posts/best-airline-approved-pet-carriers.html",
+    "date": "2026-12-21",
+    "readTime": "6 min read",
+    "icon": "carrier",
+    "featured": false
+  },
+  {
+    "id": "interactive-cat-toys-boredom",
+    "title": "Best Automatic Motion-Activated Cat Toys for Indoor Boredom",
+    "category": "Outdoor & Active Pet Gear",
+    "summary": "Automatic motion-activated cat toys that fight indoor boredom, compared on movement style, auto shutoff, noise, power source, and solo-play safety.",
+    "url": "posts/best-interactive-cat-toys-boredom.html",
+    "date": "2026-12-20",
+    "readTime": "6 min read",
+    "icon": "cattoy",
+    "featured": false
+  }
+]
