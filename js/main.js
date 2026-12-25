@@ -38,6 +38,18 @@
     cattoy: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M14 54L42 18"/><circle cx="46" cy="14" r="7" fill="currentColor" fill-opacity="0.16"/><path d="M42 20c-6 2-8 8-6 13M50 20c3 6 1 12-4 15" stroke-opacity="0.7"/><circle cx="20" cy="48" r="3" fill="currentColor"/>
     </svg>`,
+    doorbell: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="22" y="8" width="20" height="48" rx="9" fill="currentColor" fill-opacity="0.10"/><circle cx="32" cy="22" r="6"/><circle cx="32" cy="22" r="2.4" fill="currentColor"/><circle cx="32" cy="44" r="4"/><path d="M14 18a12 12 0 0 1 4-6M50 18a12 12 0 0 0-4-6"/>
+    </svg>`,
+    powerbank: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="16" y="8" width="32" height="48" rx="9" fill="currentColor" fill-opacity="0.10"/><circle cx="32" cy="26" r="9"/><path d="M34 20l-5 8h5l-3 7 8-10h-5l3-5z" fill="currentColor" fill-opacity="0.25"/><path d="M26 50h12"/>
+    </svg>`,
+    ledcollar: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M10 22c8 12 36 12 44 0l-3 12c-10 9-28 9-38 0l-3-12z" fill="currentColor" fill-opacity="0.10"/><circle cx="20" cy="30" r="2.2" fill="currentColor"/><circle cx="32" cy="33" r="2.2" fill="currentColor"/><circle cx="44" cy="30" r="2.2" fill="currentColor"/><path d="M32 38v6"/><circle cx="32" cy="50" r="5"/>
+    </svg>`,
+    pawwasher: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M16 14h32l-3 38a6 6 0 0 1-6 5H25a6 6 0 0 1-6-5l-3-38z" fill="currentColor" fill-opacity="0.10"/><path d="M16 24h32" stroke-opacity="0.65"/><ellipse cx="32" cy="42" rx="6" ry="5" fill="currentColor" fill-opacity="0.25"/><circle cx="23" cy="35" r="2.6"/><circle cx="32" cy="32" r="2.8"/><circle cx="41" cy="35" r="2.6"/>
+    </svg>`,
     default: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <ellipse cx="32" cy="42" rx="11" ry="9" fill="currentColor" fill-opacity="0.16"/><circle cx="17" cy="30" r="5.5"/><circle cx="26" cy="22" r="6"/><circle cx="38" cy="22" r="6"/><circle cx="47" cy="30" r="5.5"/>
     </svg>`

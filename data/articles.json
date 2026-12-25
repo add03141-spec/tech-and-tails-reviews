@@ -108,5 +108,49 @@
     "readTime": "6 min read",
     "icon": "cattoy",
     "featured": false
+  },
+  {
+    "id": "best-smart-video-doorbells-no-subscription",
+    "title": "Best Wireless Video Doorbells with Local Storage & No Monthly Fee",
+    "category": "Smart & Mobile Tech",
+    "summary": "Four wireless video doorbells that record locally to a card or hub, so you can skip monthly cloud fees without losing package alerts.",
+    "url": "posts/best-smart-video-doorbells-no-subscription.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "doorbell",
+    "featured": false
+  },
+  {
+    "id": "best-magnetic-wireless-power-banks-iphone",
+    "title": "Best Slim MagSafe Wireless Power Banks for Daily Travel",
+    "category": "Smart & Mobile Tech",
+    "summary": "Four slim MagSafe power banks that snap onto your iPhone for cable-free top-ups, compared on capacity, grip strength, heat, and travel size.",
+    "url": "posts/best-magnetic-wireless-power-banks-iphone.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "powerbank",
+    "featured": false
+  },
+  {
+    "id": "best-led-light-up-dog-collars-night",
+    "title": "Best Rechargeable LED Light-Up Dog Collars for Night Walks",
+    "category": "Outdoor & Active Pet Gear",
+    "summary": "Four rechargeable LED collars that keep your dog visible on night walks, compared on brightness, battery life, sizing, and weather resistance.",
+    "url": "posts/best-led-light-up-dog-collars-night.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "ledcollar",
+    "featured": false
+  },
+  {
+    "id": "best-portable-dog-paw-cleaners-muddy",
+    "title": "Best Portable Dog Paw Washer Cups for Muddy Trail Paws",
+    "category": "Outdoor & Active Pet Gear",
+    "summary": "Four portable paw washer cups with soft silicone bristles that scrub muddy trail paws clean before your dog reaches the car or couch.",
+    "url": "posts/best-portable-dog-paw-cleaners-muddy.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "pawwasher",
+    "featured": false
   }
 ]
