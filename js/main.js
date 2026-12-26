@@ -50,6 +50,15 @@
     pawwasher: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M16 14h32l-3 38a6 6 0 0 1-6 5H25a6 6 0 0 1-6-5l-3-38z" fill="currentColor" fill-opacity="0.10"/><path d="M16 24h32" stroke-opacity="0.65"/><ellipse cx="32" cy="42" rx="6" ry="5" fill="currentColor" fill-opacity="0.25"/><circle cx="23" cy="35" r="2.6"/><circle cx="32" cy="32" r="2.8"/><circle cx="41" cy="35" r="2.6"/>
     </svg>`,
+    fence: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M8 54V22M24 54V16M40 54V16M56 54V22"/><path d="M6 30h52M6 44h52" stroke-opacity="0.65"/><ellipse cx="32" cy="42" rx="6" ry="5" fill="currentColor" fill-opacity="0.25"/><circle cx="23" cy="35" r="2.6"/><circle cx="32" cy="32" r="2.8"/><circle cx="41" cy="35" r="2.6"/>
+    </svg>`,
+    carseat: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M14 14h24v22H14z" fill="currentColor" fill-opacity="0.10"/><path d="M14 36h36v10H14z"/><path d="M38 14l8 22"/><ellipse cx="26" cy="27" rx="5" ry="4" fill="currentColor" fill-opacity="0.25"/><circle cx="19" cy="21" r="2.2"/><circle cx="26" cy="19" r="2.4"/><circle cx="33" cy="21" r="2.2"/>
+    </svg>`,
+    meshwifi: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="32" cy="44" r="4" fill="currentColor"/><path d="M20 34a17 17 0 0 1 24 0M13 25a27 27 0 0 1 38 0"/><circle cx="14" cy="52" r="3"/><circle cx="50" cy="52" r="3"/><path d="M17 50l11-4M47 50L36 46" stroke-opacity="0.65"/>
+    </svg>`,
     default: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <ellipse cx="32" cy="42" rx="11" ry="9" fill="currentColor" fill-opacity="0.16"/><circle cx="17" cy="30" r="5.5"/><circle cx="26" cy="22" r="6"/><circle cx="38" cy="22" r="6"/><circle cx="47" cy="30" r="5.5"/>
     </svg>`

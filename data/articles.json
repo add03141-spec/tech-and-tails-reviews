@@ -152,5 +152,38 @@
     "readTime": "6 min read",
     "icon": "pawwasher",
     "featured": false
+  },
+  {
+    "id": "best-wireless-dog-fence-escape-artists",
+    "title": "Best Wireless Dog Fences for Dogs That Escape the Yard",
+    "category": "Outdoor & Active Pet Gear",
+    "summary": "Four wireless and GPS dog fence systems that keep determined escape artists safely in the yard, compared on boundary type, training, collar fit, and subscriptions.",
+    "url": "posts/best-wireless-dog-fence-escape-artists.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "fence",
+    "featured": false
+  },
+  {
+    "id": "best-dog-car-seat-covers-hammock",
+    "title": "Best Waterproof Dog Car Seat Covers for Mud, Hair & Scratches",
+    "category": "Outdoor & Active Pet Gear",
+    "summary": "Four waterproof hammock-style dog car seat covers that protect upholstery from mud, hair, and scratches, compared on fit, grip, cleaning, and door protection.",
+    "url": "posts/best-dog-car-seat-covers-hammock.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "carseat",
+    "featured": false
+  },
+  {
+    "id": "best-mesh-wifi-systems-dead-zones",
+    "title": "Best Mesh Wi-Fi Systems for Homes With Dead Zones & Dropped Calls",
+    "category": "Smart & Mobile Tech",
+    "summary": "Four mesh Wi-Fi systems that eliminate dead zones and dropped video calls, compared on coverage, Wi-Fi standard, backhaul, app controls, and subscriptions.",
+    "url": "posts/best-mesh-wifi-systems-dead-zones.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "meshwifi",
+    "featured": false
   }
 ]
